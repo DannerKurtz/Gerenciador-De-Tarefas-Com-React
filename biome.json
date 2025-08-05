@@ -1,0 +1,46 @@
+{
+  "$schema": "https://biomejs.dev/schemas/config.json",
+  "formatter": {
+    "enabled": true,
+    "indentStyle": "space",
+    "indentWidth": 2,
+    "lineWidth": 60,
+    "lineEnding": "lf",
+    "bracketSpacing": true,
+    "bracketSameLine": false,
+    "attributePosition": "auto",
+    "expand": "auto",
+    "useEditorconfig": false
+  },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "recommended": true,
+      "a11y": {
+        "useButtonType": "error"
+      }
+    }
+  },
+  "files": {
+    "ignoreUnknown": true,
+    "includes": [
+      "**/*.ts",
+      "**/*.tsx",
+      "**/*.js",
+      "**/*.jsx",
+      "**/*.json",
+      "**/*.css",
+      "**/*.graphql",
+      "**/*.md"
+    ],
+    "experimentalScannerIgnores": [
+      "node_modules",
+      "dist",
+      "build",
+      ".next",
+      "coverage"
+    ]
+  },
+  "plugins": [],
+  "assist": {}
+}
